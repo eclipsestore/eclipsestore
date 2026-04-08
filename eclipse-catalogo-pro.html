@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Eclipse Store — Catálogo Digital 2025</title>
+<meta name="description" content="Catálogo Eclipse Store 2025. Blusas, conjuntos y más. Medellín · Envíos a toda Colombia.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#16141A;--bone:#FAF8F4;--blush:#EDD5D5;--rose:#B8465E;--rose-d:#8C2F44;
+  --rose-pale:#F7EBEC;--taupe:#C4AFA0;--sage:#8E9E8C;--cream:#F5EFE6;--gold:#C49A5A;
+  --wa:#25D366;--text-muted:#8A8490;--border:rgba(180,70,94,.15);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-tap-highlight-color:transparent}
+body{font-family:'DM Sans',sans-serif;background:var(--bone);color:var(--ink);overflow-x:hidden;max-width:480px;margin:0 auto}
+img{display:block;width:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+button{font-family:'DM Sans',sans-serif;cursor:pointer;border:none;outline:none}
+
+/* ═══════════════ PORTADA ═══════════════ */
+.cover{position:relative;height:100svh;min-height:600px;display:flex;flex-direction:column;background:var(--ink);overflow:hidden}
+.cover-img{position:absolute;inset:0;object-fit:cover;opacity:.55;height:100%;width:100%}
+.cover-grain{position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");pointer-events:none;opacity:.4}
+.cover-top{position:relative;z-index:2;padding:2rem 1.75rem 0;display:flex;justify-content:space-between;align-items:center}
+.cover-brand{font-family:'Playfair Display',serif;font-size:1.05rem;font-weight:400;letter-spacing:.22em;text-transform:uppercase;color:#fff}
+.cover-tag{font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.5);border:.5px solid rgba(255,255,255,.25);padding:.3rem .75rem;border-radius:2rem}
+.cover-center{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:2rem 2rem}
+.cover-eyebrow{font-size:.62rem;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.55);margin-bottom:1.25rem;display:flex;align-items:center;gap:.75rem}
+.cover-eyebrow::before,.cover-eyebrow::after{content:'';flex:1;height:.5px;background:rgba(255,255,255,.2)}
+.cover-title{font-family:'Playfair Display',serif;font-size:3.2rem;font-weight:400;line-height:1.05;color:#fff;margin-bottom:.65rem}
+.cover-title em{font-style:italic;color:var(--blush)}
+.cover-subtitle{font-size:.85rem;font-weight:300;color:rgba(255,255,255,.65);letter-spacing:.04em;line-height:1.7;max-width:280px}
+.cover-bottom{position:relative;z-index:2;padding:2rem 1.75rem;display:flex;flex-direction:column;gap:1rem}
+.cover-cta{background:var(--rose);color:#fff;padding:1rem 2rem;border-radius:.5rem;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;font-weight:500;text-align:center;transition:background .2s;display:block}
+.cover-cta:hover{background:var(--rose-d)}
+.cover-meta{display:flex;justify-content:center;gap:2rem}
+.cover-meta span{font-size:.62rem;color:rgba(255,255,255,.45);letter-spacing:.1em;text-transform:uppercase}
+.cover-scroll{position:absolute;bottom:1.5rem;left:50%;transform:translateX(-50%);z-index:2;display:flex;flex-direction:column;align-items:center;gap:.4rem;animation:scrollBounce 2s ease-in-out infinite}
+.cover-scroll span{width:.5px;height:28px;background:rgba(255,255,255,.3)}
+.cover-scroll p{font-size:.55rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.35)}
+@keyframes scrollBounce{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(5px)}}
+
+/* ═══════════════ TRUST BAR ═══════════════ */
+.trust-bar{background:var(--ink);padding:.85rem 1.75rem;display:flex;justify-content:space-around;align-items:center}
+.trust-item{text-align:center}
+.trust-item .num{font-family:'Playfair Display',serif;font-size:1.15rem;color:var(--blush)}
+.trust-item .lbl{font-size:.55rem;color:rgba(255,255,255,.4);letter-spacing:.1em;text-transform:uppercase;margin-top:1px}
+
+/* ═══════════════ SECTION COMMONS ═══════════════ */
+.sec-header{padding:2.5rem 1.75rem 1.25rem;text-align:center}
+.sec-eyebrow{font-size:.58rem;letter-spacing:.25em;text-transform:uppercase;color:var(--rose);margin-bottom:.65rem;display:flex;align-items:center;justify-content:center;gap:.75rem}
+.sec-eyebrow::before,.sec-eyebrow::after{content:'';width:28px;height:.5px;background:var(--rose)}
+.sec-title{font-family:'Playfair Display',serif;font-size:1.85rem;font-weight:400;line-height:1.15;color:var(--ink)}
+.sec-title em{font-style:italic;color:var(--rose)}
+.sec-sub{font-size:.8rem;color:var(--text-muted);margin-top:.5rem;line-height:1.7;font-weight:300}
+
+/* ═══════════════ MARQUEE ═══════════════ */
+.mq{overflow:hidden;background:var(--rose);padding:.7rem 0}
+.mq-track{display:flex;gap:2rem;animation:mqAnim 18s linear infinite;white-space:nowrap}
+.mq-track span{font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.88);flex-shrink:0}
+.mq-track .d{opacity:.45}
+@keyframes mqAnim{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ═══════════════ DESTACADOS ═══════════════ */
+.destacados{padding:0 1.25rem 2rem}
+.dest-grid{display:grid;grid-template-columns:1fr 1fr;gap:.85rem}
+.dest-card{position:relative;border-radius:.85rem;overflow:hidden;cursor:pointer;background:var(--ink)}
+.dest-card.tall{grid-row:span 2}
+.dest-img{aspect-ratio:3/4;transition:transform .4s}
+.dest-card.tall .dest-img{aspect-ratio:auto;height:100%}
+.dest-card:hover .dest-img{transform:scale(1.04)}
+.dest-img img{width:100%;height:100%;object-fit:cover;opacity:.82;transition:opacity .3s}
+.dest-card:hover .dest-img img{opacity:.9}
+.dest-overlay{position:absolute;inset:0;background:linear-gradient(transparent 40%,rgba(22,20,26,.75) 100%);pointer-events:none}
+.dest-badge{position:absolute;top:.65rem;left:.65rem;background:var(--rose);color:#fff;font-size:.52rem;letter-spacing:.12em;text-transform:uppercase;padding:.25rem .6rem;border-radius:2rem;font-weight:500}
+.dest-info{position:absolute;bottom:0;left:0;right:0;padding:.85rem}
+.dest-name{font-family:'Playfair Display',serif;font-size:.95rem;color:#fff;font-weight:400;line-height:1.25}
+.dest-price{font-size:.72rem;color:rgba(255,255,255,.75);margin-top:.25rem}
+.dest-cta-mini{margin-top:.55rem;background:rgba(255,255,255,.15);backdrop-filter:blur(4px);border:.5px solid rgba(255,255,255,.3);color:#fff;font-size:.58rem;letter-spacing:.1em;text-transform:uppercase;padding:.35rem .75rem;border-radius:2rem;display:inline-block}
+
+/* ═══════════════ CATEGORÍA PILL ═══════════════ */
+.cat-pills{padding:.5rem 1.25rem 1rem;display:flex;gap:.5rem;overflow-x:auto;scrollbar-width:none}
+.cat-pills::-webkit-scrollbar{display:none}
+.cat-pill{flex-shrink:0;padding:.45rem 1.1rem;border-radius:2rem;font-size:.68rem;letter-spacing:.08em;cursor:pointer;transition:all .15s;border:.5px solid var(--border)}
+.cat-pill.on,.cat-pill:hover{background:var(--rose);color:#fff;border-color:var(--rose)}
+.cat-pill:not(.on){background:transparent;color:var(--text-muted)}
+
+/* ═══════════════ PRODUCTS GRID ═══════════════ */
+.prods-section{padding:0 1.25rem}
+.cat-divider{display:flex;align-items:center;gap:.85rem;margin:2rem 0 1.1rem}
+.cat-divider span{font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:400;color:var(--ink);white-space:nowrap}
+.cat-divider::before,.cat-divider::after{content:'';flex:1;height:.5px;background:var(--border)}
+.prod-grid{display:grid;grid-template-columns:1fr 1fr;gap:.85rem;margin-bottom:.5rem}
+.prod-card{border-radius:.75rem;overflow:hidden;background:#fff;border:.5px solid rgba(0,0,0,.06);cursor:pointer;transition:transform .2s}
+.prod-card:hover{transform:translateY(-3px)}
+.prod-card.hidden{display:none}
+.prod-img{position:relative;aspect-ratio:3/4;overflow:hidden;background:var(--rose-pale)}
+.prod-img img{transition:transform .4s}
+.prod-card:hover .prod-img img{transform:scale(1.04)}
+.p-badge{position:absolute;top:.5rem;left:.5rem;font-size:.5rem;letter-spacing:.1em;text-transform:uppercase;padding:.22rem .55rem;border-radius:2rem;font-weight:500}
+.p-badge.nuevo{background:var(--rose);color:#fff}
+.p-badge.popular{background:var(--gold);color:#fff}
+.p-badge.ago{background:var(--ink);color:#fff}
+.p-fav{position:absolute;top:.5rem;right:.5rem;width:26px;height:26px;border-radius:50%;background:rgba(255,255,255,.88);display:flex;align-items:center;justify-content:center;font-size:.75rem;border:none;transition:transform .15s;cursor:pointer}
+.p-fav:hover{transform:scale(1.15)}
+.p-fav.on{color:var(--rose)}
+.prod-body{padding:.7rem .75rem .85rem}
+.p-cat{font-size:.52rem;letter-spacing:.14em;text-transform:uppercase;color:var(--rose);margin-bottom:.2rem}
+.p-name{font-family:'Playfair Display',serif;font-size:.88rem;font-weight:400;color:var(--ink);line-height:1.3;margin-bottom:.25rem}
+.p-desire{font-size:.62rem;color:var(--text-muted);line-height:1.5;margin-bottom:.4rem;font-weight:300}
+.p-bottom{display:flex;align-items:center;justify-content:space-between}
+.p-price{font-size:.82rem;font-weight:500;color:var(--rose)}
+.p-price s{color:var(--text-muted);font-size:.7rem;font-weight:300;margin-right:2px}
+.p-tallas{font-size:.52rem;color:var(--text-muted);margin-top:.2rem}
+
+/* ═══════════════ BANNER CTA ═══════════════ */
+.cta-banner{margin:2.5rem 1.25rem;background:var(--ink);border-radius:1rem;padding:2rem 1.5rem;text-align:center;position:relative;overflow:hidden}
+.cta-banner::before{content:'✦';position:absolute;font-size:8rem;color:rgba(255,255,255,.03);top:-1.5rem;right:-1rem;line-height:1}
+.cta-eyebrow{font-size:.58rem;letter-spacing:.25em;text-transform:uppercase;color:var(--blush);margin-bottom:.75rem}
+.cta-title{font-family:'Playfair Display',serif;font-size:1.6rem;color:#fff;font-weight:400;line-height:1.2;margin-bottom:.65rem}
+.cta-title em{font-style:italic;color:var(--blush)}
+.cta-sub{font-size:.75rem;color:rgba(255,255,255,.5);line-height:1.7;margin-bottom:1.5rem;font-weight:300}
+.cta-btn-wa{background:var(--wa);color:#fff;padding:.9rem 1.5rem;border-radius:.5rem;font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;font-weight:500;display:flex;align-items:center;justify-content:center;gap:.6rem;margin-bottom:.65rem}
+.cta-btn-wa svg{width:18px;height:18px;flex-shrink:0}
+.cta-social{font-size:.6rem;color:rgba(255,255,255,.35);letter-spacing:.08em}
+.cta-social a{color:rgba(255,255,255,.55)}
+
+/* ═══════════════ TENDENCIA SCROLL ═══════════════ */
+.tendencia-wrap{padding:0 0 1.5rem}
+.h-scroll{display:flex;gap:.85rem;overflow-x:auto;padding:0 1.25rem;scrollbar-width:none}
+.h-scroll::-webkit-scrollbar{display:none}
+.h-card{flex-shrink:0;width:180px;border-radius:.85rem;overflow:hidden;background:#fff;border:.5px solid rgba(0,0,0,.06);cursor:pointer}
+.h-card-img{position:relative;aspect-ratio:3/4;overflow:hidden;background:var(--rose-pale)}
+.h-card-img img{transition:transform .4s}
+.h-card:hover .h-card-img img{transform:scale(1.05)}
+.h-card-body{padding:.6rem .7rem .75rem}
+.h-name{font-family:'Playfair Display',serif;font-size:.82rem;color:var(--ink);line-height:1.25;margin-bottom:.2rem}
+.h-price{font-size:.75rem;font-weight:500;color:var(--rose)}
+.h-fire{position:absolute;top:.5rem;left:.5rem;font-size:.55rem;background:rgba(255,80,0,.88);color:#fff;padding:.2rem .5rem;border-radius:2rem;letter-spacing:.08em;text-transform:uppercase}
+
+/* ═══════════════ BENEFICIOS ═══════════════ */
+.beneficios{margin:0 1.25rem 2rem;background:var(--cream);border-radius:1rem;padding:1.5rem}
+.ben-title{font-family:'Playfair Display',serif;font-size:1rem;color:var(--ink);margin-bottom:1.1rem;text-align:center}
+.ben-grid{display:grid;grid-template-columns:1fr 1fr;gap:.75rem}
+.ben-item{background:#fff;border-radius:.65rem;padding:.85rem .75rem;text-align:center;border:.5px solid var(--border)}
+.ben-icon{font-size:1.35rem;margin-bottom:.4rem}
+.ben-label{font-size:.68rem;font-weight:500;color:var(--ink);margin-bottom:.15rem}
+.ben-sub{font-size:.58rem;color:var(--text-muted);line-height:1.5}
+
+/* ═══════════════ TESTIMONIOS ═══════════════ */
+.test-section{padding:0 1.25rem 2rem}
+.test-card{background:#fff;border-radius:.85rem;padding:1.25rem;border:.5px solid var(--border);margin-bottom:.75rem}
+.test-stars{color:var(--gold);font-size:.8rem;margin-bottom:.6rem;letter-spacing:.05em}
+.test-text{font-family:'Playfair Display',serif;font-size:.88rem;font-style:italic;color:var(--ink);line-height:1.65;margin-bottom:.85rem}
+.test-aut{display:flex;align-items:center;gap:.65rem}
+.test-av{width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.78rem;font-weight:500;flex-shrink:0}
+.t-av1{background:#EDD5D5;color:#8C2F44}
+.t-av2{background:#D5DDE8;color:#2F508C}
+.t-av3{background:#D5E8D6;color:#2F8C3B}
+.test-nom{font-size:.75rem;font-weight:500;color:var(--ink)}
+.test-ciu{font-size:.62rem;color:var(--text-muted)}
+.test-verified{font-size:.55rem;color:var(--sage);margin-left:auto;letter-spacing:.08em;text-transform:uppercase}
+
+/* ═══════════════ FOOTER ═══════════════ */
+.footer{background:var(--ink);padding:2.5rem 1.75rem 2rem;text-align:center}
+.footer-logo{font-family:'Playfair Display',serif;font-size:1.35rem;font-weight:400;letter-spacing:.2em;text-transform:uppercase;color:#fff;margin-bottom:.5rem}
+.footer-logo em{font-style:italic;color:var(--blush)}
+.footer-tagline{font-size:.68rem;color:rgba(255,255,255,.35);letter-spacing:.08em;margin-bottom:1.75rem}
+.footer-socials{display:flex;justify-content:center;gap:.75rem;margin-bottom:1.75rem}
+.f-soc{width:40px;height:40px;border-radius:50%;border:.5px solid rgba(255,255,255,.15);display:flex;align-items:center;justify-content:center;font-size:.7rem;color:rgba(255,255,255,.55);transition:all .2s}
+.f-soc:hover{background:var(--rose);border-color:var(--rose);color:#fff}
+.footer-wa{background:var(--wa);color:#fff;padding:.9rem 1.5rem;border-radius:.5rem;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-weight:500;display:flex;align-items:center;justify-content:center;gap:.55rem;margin-bottom:1.25rem}
+.footer-info{font-size:.62rem;color:rgba(255,255,255,.25);line-height:1.8}
+.footer-divider{height:.5px;background:rgba(255,255,255,.06);margin:1.5rem 0}
+.footer-copy{font-size:.58rem;color:rgba(255,255,255,.2);letter-spacing:.05em}
+
+/* ═══════════════ WA FLOAT ═══════════════ */
+.wa-float{position:fixed;bottom:1.5rem;right:1.5rem;z-index:300;width:52px;height:52px;border-radius:50%;background:var(--wa);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 18px rgba(37,211,102,.45);animation:waPulse 2.5s ease-in-out infinite}
+@keyframes waPulse{0%,100%{box-shadow:0 4px 18px rgba(37,211,102,.45)}50%{box-shadow:0 4px 28px rgba(37,211,102,.7)}}
+
+/* ═══════════════ MODAL ═══════════════ */
+.modal-ov{position:fixed;inset:0;background:rgba(22,20,26,.7);z-index:400;opacity:0;pointer-events:none;transition:opacity .25s;backdrop-filter:blur(6px);display:flex;align-items:flex-end}
+.modal-ov.open{opacity:1;pointer-events:all}
+.modal{background:#fff;border-radius:1.25rem 1.25rem 0 0;width:100%;max-height:90vh;overflow-y:auto;transform:translateY(100%);transition:transform .3s cubic-bezier(.4,0,.2,1)}
+.modal-ov.open .modal{transform:translateY(0)}
+.modal-handle{width:36px;height:4px;background:rgba(0,0,0,.12);border-radius:2px;margin:.85rem auto .5rem}
+.modal-img{position:relative;aspect-ratio:3/4;background:var(--rose-pale);overflow:hidden}
+.modal-img img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.modal-img-badge{position:absolute;top:.75rem;left:.75rem;background:var(--rose);color:#fff;font-size:.52rem;letter-spacing:.1em;text-transform:uppercase;padding:.25rem .65rem;border-radius:2rem}
+.modal-img-brand{position:absolute;bottom:.75rem;left:.75rem;font-family:'Playfair Display',serif;font-size:.72rem;color:rgba(255,255,255,.9);font-style:italic;background:rgba(22,20,26,.35);padding:.2rem .6rem;border-radius:2rem;backdrop-filter:blur(4px)}
+.modal-body{padding:1.5rem 1.25rem}
+.modal-brand-tag{font-size:.55rem;letter-spacing:.18em;text-transform:uppercase;color:var(--rose);margin-bottom:.35rem}
+.modal-name{font-family:'Playfair Display',serif;font-size:1.35rem;font-weight:400;color:var(--ink);margin-bottom:.25rem;line-height:1.2}
+.modal-desire{font-size:.75rem;color:var(--text-muted);line-height:1.65;margin-bottom.85rem;font-weight:300}
+.modal-price-row{display:flex;align-items:baseline;gap:.55rem;margin:.75rem 0}
+.modal-price{font-size:1.35rem;font-weight:500;color:var(--rose)}
+.modal-old{font-size:.88rem;color:var(--text-muted);text-decoration:line-through}
+.modal-save{font-size:.62rem;background:#E8F5EA;color:#1E7E3E;padding:.18rem .5rem;border-radius:1rem;font-weight:500}
+.modal-divider{height:.5px;background:var(--border);margin:.9rem 0}
+.modal-label{font-size:.58rem;letter-spacing:.14em;text-transform:uppercase;color:var(--text-muted);margin-bottom:.45rem}
+.tallas-row{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.85rem}
+.talla-btn{width:38px;height:38px;border-radius:.4rem;border:1px solid rgba(184,70,94,.2);background:transparent;font-size:.75rem;color:var(--ink);cursor:pointer;transition:all .15s;display:flex;align-items:center;justify-content:center}
+.talla-btn.on{background:var(--rose);color:#fff;border-color:var(--rose)}
+.talla-btn:hover:not(.on){border-color:var(--rose);color:var(--rose)}
+.colores-row{display:flex;gap:.5rem;margin-bottom:.85rem}
+.color-dot{width:26px;height:26px;border-radius:50%;border:2px solid transparent;cursor:pointer;transition:all .15s}
+.color-dot.on{border-color:var(--rose)}
+.qty-row{display:flex;align-items:center;gap:.75rem;margin-bottom:.85rem}
+.qty-btn{width:30px;height:30px;border-radius:.35rem;border:.5px solid var(--border);background:transparent;font-size:.95rem;cursor:pointer;display:flex;align-items:center;justify-content:center;color:var(--ink);transition:background .15s}
+.qty-btn:hover{background:var(--rose-pale)}
+.qty-num{font-size:.9rem;font-weight:500;min-width:22px;text-align:center}
+.pago-box{background:var(--cream);border-radius:.65rem;padding:.85rem;margin-bottom:.85rem}
+.pago-lbl{font-size:.58rem;letter-spacing:.14em;text-transform:uppercase;color:var(--text-muted);margin-bottom:.5rem}
+.pago-grid{display:grid;grid-template-columns:1fr 1fr;gap:.4rem}
+.pago-met{border:.5px solid var(--border);border-radius:.4rem;padding:.5rem .65rem;cursor:pointer;display:flex;align-items:center;gap:.4rem;background:transparent;transition:all .15s}
+.pago-met.on,.pago-met:hover{border-color:var(--rose);background:var(--rose-pale)}
+.pago-dot{width:6px;height:6px;border-radius:50%;border:1.5px solid var(--text-muted);flex-shrink:0;transition:all .15s}
+.pago-met.on .pago-dot{background:var(--rose);border-color:var(--rose)}
+.pago-met span{font-size:.67rem;color:var(--ink)}
+.pago-info{background:#E8F5EA;border-radius:.4rem;padding:.55rem .75rem;font-size:.68rem;color:#1E7E3E;line-height:1.55;margin-top:.4rem;display:none}
+.pago-info.show{display:block}
+.modal-btns{display:flex;flex-direction:column;gap:.55rem;margin-bottom:.85rem}
+.modal-btn-buy{background:var(--rose);color:#fff;border:none;border-radius:.5rem;padding:.85rem;font-family:'DM Sans',sans-serif;font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;transition:background .2s;font-weight:500}
+.modal-btn-buy:hover{background:var(--rose-d)}
+.modal-btn-wa{background:#fff;color:var(--wa);border:1px solid var(--wa);border-radius:.5rem;padding:.75rem;font-family:'DM Sans',sans-serif;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:.45rem}
+.modal-gars{display:flex;justify-content:space-around;flex-wrap:wrap;gap:.5rem;padding-top:.5rem}
+.modal-gar{font-size:.6rem;color:var(--text-muted);display:flex;align-items:center;gap:.3rem}
+
+/* ANIM */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s,transform .6s}
+.reveal.vis{opacity:1;transform:translateY(0)}
+.reveal:nth-child(2){transition-delay:.08s}
+.reveal:nth-child(3){transition-delay:.16s}
+.reveal:nth-child(4){transition-delay:.24s}
+
+/* Close btn */
+.modal-close-btn{position:absolute;top:.75rem;right:.85rem;width:30px;height:30px;border-radius:50%;background:rgba(22,20,26,.07);border:none;cursor:pointer;font-size:.9rem;display:flex;align-items:center;justify-content:center;color:var(--text-muted);z-index:5;transition:background .15s}
+.modal-close-btn:hover{background:var(--rose-pale);color:var(--rose)}
+</style>
+</head>
+<body>
+
+<!-- ══════════ PORTADA ══════════ -->
+<div class="cover">
+  <img class="cover-img" src="https://lh3.googleusercontent.com/pw/AP1GczM-1Ri3kCLGl6mNbW4ojWc4wB9BuIYYyq4pmNbMuaffUDz3WMczuyp4yooLWPXUzYZDTQ_EZlG-9P1id0yrgv3Ic81V7EedUy9kaeh81Q8v_BudDBLd=w1200-no" alt="Eclipse Store portada">
+  <div class="cover-grain"></div>
+  <div class="cover-top">
+    <div class="cover-brand">Eclipse Store</div>
+    <div class="cover-tag">Colección 2025</div>
+  </div>
+  <div class="cover-center">
+    <div class="cover-eyebrow">Medellín · Colombia</div>
+    <h1 class="cover-title">Viste lo que<br>sientes por<br><em>dentro</em></h1>
+    <p class="cover-subtitle">Blusas femeninas de calidad real. Diseños únicos al precio que mereces.</p>
+  </div>
+  <div class="cover-bottom">
+    <a href="https://wa.me/573102048097?text=Hola%20Eclipse%20Store!%20Vi%20el%20cat%C3%A1logo%20y%20quiero%20pedir%20%F0%9F%8C%99" class="cover-cta" target="_blank">Pedir por WhatsApp ahora →</a>
+    <div class="cover-meta">
+      <span>+500 clientas</span>
+      <span>Envío Colombia</span>
+      <span>Pago seguro</span>
+    </div>
+  </div>
+  <div class="cover-scroll"><span></span><p>desliza</p></div>
+</div>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-item"><div class="num">+500</div><div class="lbl">Pedidos</div></div>
+  <div class="trust-item"><div class="num">5★</div><div class="lbl">Calificación</div></div>
+  <div class="trust-item"><div class="num">5-8</div><div class="lbl">Días entrega</div></div>
+  <div class="trust-item"><div class="num">30+</div><div class="lbl">Modelos</div></div>
+</div>
+
+<!-- MARQUEE -->
+<div class="mq">
+  <div class="mq-track">
+    <span>Calidad real</span><span class="d">✦</span><span>Hecho en Colombia</span><span class="d">✦</span><span>Pago seguro</span><span class="d">✦</span><span>Envío rápido</span><span class="d">✦</span><span>+500 clientas felices</span><span class="d">✦</span><span>Eclipse Store 2025</span><span class="d">✦</span>
+    <span>Calidad real</span><span class="d">✦</span><span>Hecho en Colombia</span><span class="d">✦</span><span>Pago seguro</span><span class="d">✦</span><span>Envío rápido</span><span class="d">✦</span><span>+500 clientas felices</span><span class="d">✦</span><span>Eclipse Store 2025</span><span class="d">✦</span>
+  </div>
+</div>
+
+<!-- DESTACADOS HERO -->
+<div class="sec-header reveal">
+  <div class="sec-eyebrow">Portada del catálogo</div>
+  <h2 class="sec-title">Más <em>vendidos</em></h2>
+  <p class="sec-sub">Las piezas que nuestras clientas más aman esta temporada</p>
+</div>
+<div class="destacados">
+  <div class="dest-grid">
+    <div class="dest-card tall reveal" onclick="abrirModal(1)">
+      <div class="dest-img"><img src="https://lh3.googleusercontent.com/pw/AP1GczM5xixIz3zSvfJZ-sjs1BQWGE64mr6_UJaUFTTNuF0NQcCmexAQryqi0FfQEiJ1tthmCRoZW4lP42LrZdxdEc9PeDapaA4GobC2HEpNFj9wEKCwFTJ6=w600-no" alt="" loading="lazy"></div>
+      <div class="dest-overlay"></div>
+      <div class="dest-badge">⭐ Más vendida</div>
+      <div class="dest-info">
+        <div class="dest-name">Blusa Romántica Favorita</div>
+        <div class="dest-price">$42.900</div>
+        <div class="dest-cta-mini">Ver y pedir →</div>
+      </div>
+    </div>
+    <div class="dest-card reveal" onclick="abrirModal(2)">
+      <div class="dest-img"><img src="https://lh3.googleusercontent.com/pw/AP1GczPxsvAOaTgjxS2ZEPFr8CYCs1kEwtBIrtruzwAg_nePmktB2zAAiLkdzb4vAqU1rRbpen9QwaIF4-zMG5noY6MB3uLfD3w85Q7CtTFRu-4t1cBPeVIw=w600-no" alt="" loading="lazy"></div>
+      <div class="dest-overlay"></div>
+      <div class="dest-badge" style="background:var(--gold)">🔥 Tendencia</div>
+      <div class="dest-info">
+        <div class="dest-name">Blusa Eclipse Lila</div>
+        <div class="dest-price">$45.900</div>
+      </div>
+    </div>
+    <div class="dest-card reveal" onclick="abrirModal(3)">
+      <div class="dest-img"><img src="https://lh3.googleusercontent.com/pw/AP1GczOaYnCO5wwQP6LRMiS8Quz-OGKHO-mpaIAlJxNivq4LPAgFuNxeVlTKJR_wU7icjLDq-QR7299A4JFjYTaalX4efp5QhRCLKXvzakftMeNSZx4mi2qp=w600-no" alt="" loading="lazy"></div>
+      <div class="dest-overlay"></div>
+      <div class="dest-badge" style="background:var(--ink)">💥 Última</div>
+      <div class="dest-info">
+        <div class="dest-name">Blusa Floral Rosada</div>
+        <div class="dest-price">$48.900</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CTA 1 -->
+<div class="cta-banner reveal">
+  <div class="cta-eyebrow">Pedidos directos</div>
+  <div class="cta-title">¿Te gustó<br><em>algo?</em></div>
+  <p class="cta-sub">Escríbenos, elige tu talla y color favorito. Pagás de forma segura y te llega en 5-8 días.</p>
+  <a href="https://wa.me/573102048097?text=Hola!%20Vi%20el%20cat%C3%A1logo%20de%20Eclipse%20Store%20y%20quiero%20pedir%20%F0%9F%8C%99" class="cta-btn-wa" target="_blank">
+    <svg viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.118 1.526 5.845L.057 23.75a.5.5 0 0 0 .614.64l6.094-1.597A11.947 11.947 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 0 1-5.008-1.37l-.358-.214-3.717.974.992-3.628-.234-.373A9.818 9.818 0 0 1 2.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/></svg>
+    Pedir el tuyo por WhatsApp
+  </a>
+  <div class="cta-social">IG: <a href="https://www.instagram.com/eclipsestore_col" target="_blank">@eclipsestore_col</a> &nbsp;·&nbsp; FB: Eclipse Store</div>
+</div>
+
+<!-- TENDENCIA HORIZONTAL -->
+<div class="sec-header reveal">
+  <div class="sec-eyebrow">Esta semana</div>
+  <h2 class="sec-title">🔥 En <em>tendencia</em></h2>
+  <p class="sec-sub">Las que más se están pidiendo ahora mismo</p>
+</div>
+<div class="tendencia-wrap">
+  <div class="h-scroll" id="tendScroll"></div>
+</div>
+
+<!-- FILTROS CATÁLOGO -->
+<div class="sec-header reveal">
+  <div class="sec-eyebrow">Catálogo completo</div>
+  <h2 class="sec-title">Todas las <em>blusas</em></h2>
+  <p class="sec-sub">+30 modelos. Toca cualquiera para ver tallas, colores y pedir.</p>
+</div>
+<div class="cat-pills">
+  <div class="cat-pill on" onclick="filtrar('todas',this)">Todas</div>
+  <div class="cat-pill" onclick="filtrar('romantica',this)">🌸 Romántica</div>
+  <div class="cat-pill" onclick="filtrar('casual',this)">✨ Casual</div>
+  <div class="cat-pill" onclick="filtrar('aesthetic',this)">🌙 Aesthetic</div>
+  <div class="cat-pill" onclick="filtrar('nuevo',this)">⭐ Nuevas</div>
+</div>
+
+<!-- GRILLA -->
+<div class="prods-section">
+  <div class="cat-divider"><span>🌸 Romántica</span></div>
+  <div class="prod-grid" id="gridRomantica"></div>
+  <div class="cat-divider" style="margin-top:1.5rem"><span>✨ Casual chic</span></div>
+  <div class="prod-grid" id="gridCasual"></div>
+  <div class="cat-divider" style="margin-top:1.5rem"><span>🌙 Aesthetic</span></div>
+  <div class="prod-grid" id="gridAesthetic"></div>
+  <div class="cat-divider" style="margin-top:1.5rem"><span>⭐ Nuevos ingresos</span></div>
+  <div class="prod-grid" id="gridNuevo"></div>
+</div>
+
+<!-- CTA 2 -->
+<div class="cta-banner reveal" style="margin-top:2.5rem">
+  <div class="cta-eyebrow">No esperes más</div>
+  <div class="cta-title">Tu blusa<br><em>favorita</em><br>te espera</div>
+  <p class="cta-sub">Más de 500 clientas ya la encontraron aquí. Pagá seguro, recibí en tu casa.</p>
+  <a href="https://wa.me/573102048097?text=Hola%20Eclipse%20Store!%20Quiero%20hacer%20un%20pedido%20del%20cat%C3%A1logo%20%F0%9F%8C%99" class="cta-btn-wa" target="_blank">
+    <svg viewBox="0 0 24 24" fill="white" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.118 1.526 5.845L.057 23.75a.5.5 0 0 0 .614.64l6.094-1.597A11.947 11.947 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 0 1-5.008-1.37l-.358-.214-3.717.974.992-3.628-.234-.373A9.818 9.818 0 0 1 2.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/></svg>
+    Pedir el tuyo por WhatsApp
+  </a>
+  <div class="cta-social">IG: <a href="https://www.instagram.com/eclipsestore_col" target="_blank">@eclipsestore_col</a> &nbsp;·&nbsp; FB: Eclipse Store</div>
+</div>
+
+<!-- BENEFICIOS -->
+<div class="beneficios reveal">
+  <div class="ben-title">¿Por qué elegir Eclipse Store?</div>
+  <div class="ben-grid">
+    <div class="ben-item"><div class="ben-icon">🔒</div><div class="ben-label">Pago seguro</div><div class="ben-sub">PSE, Nequi, Bancolombia, Tarjeta</div></div>
+    <div class="ben-item"><div class="ben-icon">📦</div><div class="ben-label">Envío Colombia</div><div class="ben-sub">Con número de guía siempre</div></div>
+    <div class="ben-item"><div class="ben-icon">✅</div><div class="ben-label">Garantía real</div><div class="ben-sub">Si hay error, lo resolvemos</div></div>
+    <div class="ben-item"><div class="ben-icon">💬</div><div class="ben-label">Atención directa</div><div class="ben-sub">WhatsApp personal contigo</div></div>
+  </div>
+</div>
+
+<!-- TESTIMONIOS -->
+<div class="sec-header reveal">
+  <div class="sec-eyebrow">Lo que dicen ellas</div>
+  <h2 class="sec-title">+500 clientas que <em>brillan</em></h2>
+</div>
+<div class="test-section">
+  <div class="test-card reveal">
+    <div class="test-stars">★★★★★</div>
+    <div class="test-text">"La blusa llegó en 6 días y la calidad es increíble. Mucho mejor que lo que pedí en Shein y sin esperar semanas."</div>
+    <div class="test-aut"><div class="test-av t-av1">SM</div><div><div class="test-nom">Sara M.</div><div class="test-ciu">Bogotá</div></div><div class="test-verified">✓ Verificada</div></div>
+  </div>
+  <div class="test-card reveal">
+    <div class="test-stars">★★★★★</div>
+    <div class="test-text">"El empaque fue tan bonito que no quería abrirlo. Pagué por PSE y fue súper fácil. ¡Definitivamente vuelvo!"</div>
+    <div class="test-aut"><div class="test-av t-av2">VR</div><div><div class="test-nom">Valentina R.</div><div class="test-ciu">Medellín</div></div><div class="test-verified">✓ Verificada</div></div>
+  </div>
+  <div class="test-card reveal">
+    <div class="test-stars">★★★★★</div>
+    <div class="test-text">"Pedí 3 blusas. La atención es muy personal, siempre me respondieron rápido. ¡Recomendadas al 100%!"</div>
+    <div class="test-aut"><div class="test-av t-av3">LC</div><div><div class="test-nom">Luisa C.</div><div class="test-ciu">Cali</div></div><div class="test-verified">✓ Verificada</div></div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+  <div class="footer-logo">eclipse <em>store</em></div>
+  <div class="footer-tagline">Blusas femeninas · Medellín, Colombia</div>
+  <div class="footer-socials">
+    <a href="https://www.instagram.com/eclipsestore_col" class="f-soc" target="_blank">IG</a>
+    <a href="https://wa.me/573102048097" class="f-soc" target="_blank">WA</a>
+    <a href="https://www.facebook.com/share/1D6ECWKxQv/" class="f-soc" target="_blank">FB</a>
+    <a href="#" class="f-soc">TK</a>
+  </div>
+  <a href="https://wa.me/573102048097?text=Hola%20Eclipse%20Store!%20Quiero%20pedir%20del%20cat%C3%A1logo%20%F0%9F%8C%99" class="footer-wa" target="_blank">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.118 1.526 5.845L.057 23.75a.5.5 0 0 0 .614.64l6.094-1.597A11.947 11.947 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 0 1-5.008-1.37l-.358-.214-3.717.974.992-3.628-.234-.373A9.818 9.818 0 0 1 2.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/></svg>
+    Pide el tuyo por WhatsApp
+  </a>
+  <div class="footer-info">
+    +57 310 204 8097<br>
+    @eclipsestore_col · Eclipse Store<br>
+    Medellín, Antioquia · Colombia
+  </div>
+  <div class="footer-divider"></div>
+  <div class="footer-copy">© 2025 Eclipse Store · Todos los derechos reservados · Hecho con ♡ en Medellín</div>
+</div>
+
+<!-- WA FLOAT -->
+<a href="https://wa.me/573102048097?text=Hola%20Eclipse%20Store!%20Vi%20el%20cat%C3%A1logo%20y%20quiero%20pedir%20%F0%9F%8C%99" class="wa-float" target="_blank" aria-label="WhatsApp">
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.118 1.526 5.845L.057 23.75a.5.5 0 0 0 .614.64l6.094-1.597A11.947 11.947 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 0 1-5.008-1.37l-.358-.214-3.717.974.992-3.628-.234-.373A9.818 9.818 0 0 1 2.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/></svg>
+</a>
+
+<!-- MODAL -->
+<div class="modal-ov" id="modalOv" onclick="cerrarModal(event)">
+  <div class="modal" id="modal">
+    <div class="modal-handle"></div>
+    <button class="modal-close-btn" onclick="cerrarDirecto()">✕</button>
+    <div class="modal-img">
+      <img id="mImg" src="" alt="" loading="lazy">
+      <div class="modal-img-badge" id="mBadge">Nuevo</div>
+      <div class="modal-img-brand">eclipse store · @eclipsestore_col</div>
+    </div>
+    <div class="modal-body">
+      <div class="modal-brand-tag">Eclipse Store · Medellín, Colombia</div>
+      <div class="modal-name" id="mNombre">Blusa Eclipse</div>
+      <div class="modal-desire" id="mDesire">Perfecta para brillar en cualquier ocasión.</div>
+      <div class="modal-price-row">
+        <div class="modal-price" id="mPrecio">$42.900</div>
+        <div class="modal-old" id="mOld" style="display:none"></div>
+        <div class="modal-save" id="mSave" style="display:none"></div>
+      </div>
+      <div class="modal-divider"></div>
+      <div class="modal-label">Talla</div>
+      <div class="tallas-row">
+        <button class="talla-btn" onclick="selT(this)">XS</button>
+        <button class="talla-btn on" onclick="selT(this)">S</button>
+        <button class="talla-btn" onclick="selT(this)">M</button>
+        <button class="talla-btn" onclick="selT(this)">L</button>
+        <button class="talla-btn" onclick="selT(this)">XL</button>
+      </div>
+      <div class="modal-label">Colores disponibles</div>
+      <div class="colores-row" id="mColores"></div>
+      <div class="modal-label">Cantidad</div>
+      <div class="qty-row">
+        <button class="qty-btn" onclick="chgQty(-1)">−</button>
+        <span class="qty-num" id="qtyNum">1</span>
+        <button class="qty-btn" onclick="chgQty(1)">+</button>
+      </div>
+      <div class="modal-divider"></div>
+      <div class="pago-box">
+        <div class="pago-lbl">Forma de pago</div>
+        <div class="pago-grid">
+          <div class="pago-met" onclick="selPago(this,'PSE')"><div class="pago-dot"></div><span>PSE · Débito</span></div>
+          <div class="pago-met" onclick="selPago(this,'Nequi')"><div class="pago-dot"></div><span>Nequi</span></div>
+          <div class="pago-met" onclick="selPago(this,'Wompi/Tarjeta')"><div class="pago-dot"></div><span>Tarjeta</span></div>
+          <div class="pago-met" onclick="selPago(this,'Bancolombia')"><div class="pago-dot"></div><span>Bancolombia</span></div>
+        </div>
+        <div class="pago-info" id="pagoInfo">🔒 Te enviamos link de pago seguro por WhatsApp. En minutos confirmas tu pedido.</div>
+      </div>
+      <div class="modal-btns">
+        <button class="modal-btn-buy" onclick="comprar()">Comprar ahora →</button>
+        <button class="modal-btn-wa" onclick="consultarWa()">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.118 1.526 5.845L.057 23.75a.5.5 0 0 0 .614.64l6.094-1.597A11.947 11.947 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 0 1-5.008-1.37l-.358-.214-3.717.974.992-3.628-.234-.373A9.818 9.818 0 0 1 2.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/></svg>
+          Consultar por WhatsApp
+        </button>
+      </div>
+      <div class="modal-gars">
+        <div class="modal-gar">🔒 Pago seguro</div>
+        <div class="modal-gar">📦 Guía incluida</div>
+        <div class="modal-gar">✅ Garantía</div>
+        <div class="modal-gar">🚀 5-8 días</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+const WA = '573102048097';
+const BASE = 'https://lh3.googleusercontent.com/pw/';
+const IDs = [
+  'AP1GczM-1Ri3kCLGl6mNbW4ojWc4wB9BuIYYyq4pmNbMuaffUDz3WMczuyp4yooLWPXUzYZDTQ_EZlG-9P1id0yrgv3Ic81V7EedUy9kaeh81Q8v_BudDBLd',
+  'AP1GczM5xixIz3zSvfJZ-sjs1BQWGE64mr6_UJaUFTTNuF0NQcCmexAQryqi0FfQEiJ1tthmCRoZW4lP42LrZdxdEc9PeDapaA4GobC2HEpNFj9wEKCwFTJ6',
+  'AP1GczPxsvAOaTgjxS2ZEPFr8CYCs1kEwtBIrtruzwAg_nePmktB2zAAiLkdzb4vAqU1rRbpen9QwaIF4-zMG5noY6MB3uLfD3w85Q7CtTFRu-4t1cBPeVIw',
+  'AP1GczOaYnCO5wwQP6LRMiS8Quz-OGKHO-mpaIAlJxNivq4LPAgFuNxeVlTKJR_wU7icjLDq-QR7299A4JFjYTaalX4efp5QhRCLKXvzakftMeNSZx4mi2qp',
+  'AP1GczPAFe0EUU7UhvzcI1Npp6XBi8uqMyiql3jW5NIS5LJe5FCoRMtJCw__BSf74Qf4dlrtdRH9rLogyy8ZT0xvJQFBZWF_uXWAmo2Z0JU4WNXjCLeHQmje',
+  'AP1GczMU-U83xIgpcw35rjCF__WpAnYZxGQ1ljQiG0TOlyWR4dEiNIGxypStDEMJQEPWAePIlJEpiKj9vVQgDpy7BH5eChrxl_FruaVGe3Y6XphPyT9n7j6B',
+  'AP1GczNAK7OJs4Qx-F5gl-8Vj-O3-0S5Z-cfCV71-bp2OHjN-1A1btofKXR1-4Tw7qdvhVFlMsWvEbgIEeN4kUKMSbOZw5GTslHhv21VQqJffwdsJ20T8-L',
+  'AP1GczOTAog00IK-lDvMeWUBTbS1-YaktGZaUOgmAhtAjnJC19yNb0TXUmIHeBGvM96SpGPHCqElQsCE-stm07O6YB-mIkjxCJei5W692J4Fo9H7dJn54_h-',
+  'AP1GczNAay6huGbCazqhap32HzkB8pbhFGUQ5WJWo_nWhCPSKyIfBm1dTqKgKe8nwf6NwWIjUH6SkPliK-6B7VqF75Fk0RKzdiDKOsJlv2zi4eko-61ZqLIc',
+  'AP1GczO7rRbsXqVw9FRSJ1TkejfctXIVFLMfzSy8Mt0z5-9PgjaHgkoShXzQhDl85hzkpBrQVEF8ioLGjbDlbhAU9K_qQsmX1yqBgLp5dlgX0dFNji1uIiU4',
+  'AP1GczP8mQhurThTMXly6CdZfpPS28PA090xP2BQcCXgRr0pC-0TpJQg4ckIev5n6uw5QWUQHv8BR1YEffsznZ_uWyyJP8G7cJcRppXzgP8otM_spAF_UhAs',
+  'AP1GczO8YswXGT_f9x7z2Ks3xPJNGP3siZjcKkFDfm6Nip2XoSWmT25slgkqCdy5cMeG_w9EeGiQKHlefsLQc_E9alQzLv3iiO4LjIXGyXaES_sKLw7e8ztx',
+  'AP1GczO_S3TY9TjCp_2mR8C23N05Aw_41rxuAXMK-GUVMRhdSg2MkvQweFNFwUmMjldW4GvZwDpT3ZJGIRpyQnXwXze-0ZYR2eiruRaOGy9aKboI5Ve1twra',
+  'AP1GczPJY8yULcXgN0jivMGYWXrlhce807L8srf1AiDn-f-vDqC1Nf53Mv-3ozBXjRfP_kv5eA_V_m38_neeZMA5bpffvnresOr9sxYXukjqZetO-Z_-u94B',
+  'AP1GczPhQzTqB9gHGxZuIQDmEuwXK7EgkJTc0NjwaQhg0OC49aA3GOrlM6Kt4l9mvP2FRIMs-MBmQC4YjjJTYRwP3_zcnzq3RrF5fEd6Zuil1t12dK3I9EbT',
+  'AP1GczPfw1diUxmdisKMPWKxqlsvcRiKRakeyUtPKXSlc-AgJXmdiUOjz4TW1k9ogwok4YZlr390b_E2bhDrGpfi5vn0grvmS22utZ9otMxk15PmISnf4zBa',
+  'AP1GczN_CsYvrXYQcz2J7c8AEWdxUgNVw6nfdxaUnypJHsN5SPz4_ENv8Ws6ry6yg4DSXUiLwQqv6erou7DLRX4Kn6XEBFObC_GQYTD55PcckHVHesSnOB7L',
+  'AP1GczPlaw9UWVWleiuT0JptPTFpGWK_LTqoKhjHC7c6T0nIB7wqP3wuBslpZI_iauXI0MLIkVHgKl6SFU4OF2a4S33MsVd51tdWqrimnnST3tqKXSnxUQTS',
+  'AP1GczPiVeABs7Z5wNIuOr-7Lnc2SM18FqPzaEhEN4jEtkpLD1mDiaoEs6cyRcWjVOZWiQ4nB4KkbAaGyVp8EhucAFNF3YAl1UjxLMmkjPUAV2SjDEQaSTOX',
+  'AP1GczOY-WD6mIxUGvnxPKBydTWOFCRCQkBorHBbtqV0IK9aEZtPAymiinGh5_ICAQ78JqWPwUbiCvnRfq_KclUTWWNqU4QtKFClXUx9w8x2S-hY9PjSxdXY',
+  'AP1GczOWFjG5d3B9r-mecd801pAL8i-t5lyuxYwPRINaWOB9q7G1dyhG7GR8t0U2h7Qt7jeRC4qPEfwWJVD0-ET_qeCh2Efn1uscrWL-9GHO5jP5bn4M7GLC',
+  'AP1GczNB-lb-ZRG6jy9DMX1zBCc-m5xgE6qLM60FWoFPlK6_WNJ_I7nlm7Lz1djz3nkwC120ASxBEE5cq50pJJ3NuPORrWLial0OxcPiTnwiSstNFvron_vJ',
+  'AP1GczMXlPKRBjBV-3E9eFo8UDwdJ0TIbb_sdLi1-rNAzKT9joD_jTVGNUlbp9fuShHGmVroQbO_q1j4-r8L0aR_iwweKPJzxm0_DbO3QZI90pwpIGT_FMh8',
+  'AP1GczOPE_8Q6SjQiwADXanglpbV_fH0EXPDXp9kDO6IxlgOIIf1mc9BwbJjMizB8VGjBf57eAlMc-wxmJnzBWtDFYqrDkOQ2T3kiTHGMY43mLkvCAoO0lVE',
+  'AP1GczN74MaE42o8R8yobJoGB__At3MatoqHNrVq2Cg5m9i2qvsH46D_dk-bwEFodeGLPlNOCJmQWG26Fp_ds1eKULzN9GcD8zZCMTAhG0DL5HxINdwndZlm',
+  'AP1GczOG1zzeEFI2QB_A9G0ctN_wZwMbsEImhYSBVyyvX5J4NH2w65BZlljx_4y9rOgJ-uzSRtM_9M9yOyVdv6Une4QukyVYeJJc3liEnAcyVCj5tJmVzeTG',
+  'AP1GczOKj1I_yAk6A7jXKrczDFzRICflBhZwR6TmPTVMYa3bcKlsinX7SWIjajwxYAYybBoCfvBkKgoeGqm-vf-eaKeYS0U_dOdZEqaCEQvrczzx4RoxaDQz',
+  'AP1GczMu0EYQiCJuE3-LSYQYmQESrH9ax5pJOMazuLJHCPtOyO8aLH1mh089CiLb5yZMazRYMoUqpH8lrf9jddlBKfCwzV2fsHypHv3fzxz2P2C94jL7jcDu',
+  'AP1GczNYOEtJIL39dhTqnHBegY2xqohtB5ZfcGXkJKe07yCGZbkGRyridAnMfvxB1DybpjUsSx_pNeum1RNt4OHGdnhK8GkLcoFctBbmDE4B9t3qef_4g-KB',
+  'AP1GczMXWjKhzSAHDxELG6um09ltxAnF7ToAwFDihrZY8LvhwUTyQKcQYMg4jOmPg9XBTvZS3kC2MVYPAosIxxJTiZEymvwJ-nFqim0uColoU46y6WlBItlY'
+];
+
+const PRODS = [
+  {n:'Blusa Flor de Luna',d:'Suave al tacto · S-XL',desire:'Te va a encantar ponerla con jeans o una falda. Diseño que no pasa de moda.',p:'$38.900',pn:38900,cat:'romantica',badge:'Popular',bc:'popular',colores:['#EDD5D5','#fff','#E8DDF5'],tend:true},
+  {n:'Blusa Romántica Favorita',d:'Tejido ligero · S-XL',desire:'La más pedida del mes. Elegante sin esfuerzo.',p:'$42.900',pn:42900,po:'$52.000',ah:'17%',cat:'romantica',badge:'⭐ Más vendida',bc:'popular',colores:['#F5DDE0','#E8DDF5','#fff'],tend:true},
+  {n:'Blusa Eclipse Lila',d:'Exclusiva · S-L',desire:'Diseño único que no encontrarás en ningún otro lado.',p:'$48.900',pn:48900,cat:'aesthetic',badge:'Exclusiva',bc:'nuevo',colores:['#DDD5ED','#EDD5D5','#E8EAF0'],tend:false},
+  {n:'Blusa Encaje Suave',d:'Muy femenina · S-L',desire:'El encaje que te hace sentir especial sin parecer demasiado.',p:'$52.900',pn:52900,po:'$63.000',ah:'16%',cat:'romantica',badge:'Popular',bc:'popular',colores:['#fff','#F5DDE0','#FAF0DC'],tend:true},
+  {n:'Blusa Casual Diaria',d:'Cómoda · S-XL',desire:'Para el día a día sin sacrificar estilo. Combina con todo.',p:'$36.900',pn:36900,cat:'casual',badge:'Nuevo',bc:'nuevo',colores:['#fff','#F0F0F0','#E8EAF0'],tend:false},
+  {n:'Blusa Aesthetic Luna',d:'Edición especial · S-L',desire:'Para las que saben que la ropa también habla de tu energía.',p:'$49.900',pn:49900,cat:'aesthetic',badge:'Exclusiva',bc:'',colores:['#E8DDF5','#DDD5ED','#EDD5D5'],tend:true},
+  {n:'Blusa Soft Beige',d:'Tela premium · S-XL',desire:'Perfecta para reuniones, salidas o simplemente brillar.',p:'$43.900',pn:43900,cat:'casual',badge:'',bc:'',colores:['#F5EDE0','#E8DDF5','#fff'],tend:false},
+  {n:'Blusa Floral Rosada',d:'Diseño floral · S-XL',desire:'Con flores que hacen que todos te pregunten dónde la compraste.',p:'$45.900',pn:45900,cat:'romantica',badge:'🔥 Tendencia',bc:'popular',colores:['#F5DDE0','#EDD5D5','#E8F5E8'],tend:true},
+  {n:'Blusa Noche Chic',d:'Elegante · S-L',desire:'Para salir y robar miradas sin gastar una fortuna.',p:'$54.900',pn:54900,po:'$67.000',ah:'18%',cat:'aesthetic',badge:'💥 Última',bc:'ago',colores:['#2A2A2A','#EDD5D5','#E8DDF5'],tend:false},
+  {n:'Blusa Lazada Blanca',d:'Muy femenina · S-L',desire:'El lazo que convierte un look normal en un outfit completo.',p:'$47.900',pn:47900,cat:'romantica',badge:'Popular',bc:'popular',colores:['#fff','#F5DDE0','#EDD5D5'],tend:true},
+  {n:'Blusa Básica Premium',d:'Versátil · S-XL',desire:'La básica que no es básica. Tela que se siente cara.',p:'$35.900',pn:35900,cat:'casual',badge:'Nuevo',bc:'nuevo',colores:['#fff','#F0F0F0','#E8F5E8'],tend:false},
+  {n:'Blusa Escote Cuadrado',d:'Favorecedor · S-L',desire:'El escote que favorece todos los cuerpos. Ya lo verás.',p:'$48.900',pn:48900,cat:'romantica',badge:'',bc:'',colores:['#EDD5D5','#E8DDF5','#fff'],tend:false},
+  {n:'Blusa Mariposa',d:'Aesthetic · S-L',desire:'Para las que conectan con su energía y lo muestran con lo que visten.',p:'$52.900',pn:52900,cat:'aesthetic',badge:'Exclusiva',bc:'',colores:['#E8DDF5','#F5DDE0','#FAF0DC'],tend:false},
+  {n:'Blusa Off Shoulder',d:'Muy femenina · S-L',desire:'Ideal para mostrar hombros y brillar en cualquier ocasión.',p:'$46.900',pn:46900,cat:'romantica',badge:'Nuevo',bc:'nuevo',colores:['#fff','#F5DDE0','#EDD5D5'],tend:false},
+  {n:'Blusa Fluida Verde',d:'Fresca · S-XL',desire:'Fresca, ligera, perfecta para el calor sin perder el estilo.',p:'$39.900',pn:39900,cat:'casual',badge:'Nuevo',bc:'nuevo',colores:['#D5EDD8','#E8F5E8','#fff'],tend:false},
+  {n:'Blusa Estampado Floral',d:'Alegre · S-XL',desire:'Un estampado que sube el ánimo y sube los likes.',p:'$44.900',pn:44900,cat:'romantica',badge:'',bc:'',colores:['#F5DDE0','#EDD5D5','#E8F5E8'],tend:false},
+  {n:'Blusa Rayas Elegante',d:'Clásica · S-XL',desire:'Las rayas que siempre quedan bien. En cualquier cuerpo, en cualquier ocasión.',p:'$41.900',pn:41900,cat:'casual',badge:'',bc:'',colores:['#fff','#2A2A2A','#E8DDF5'],tend:false},
+  {n:'Blusa Cuello Alto',d:'Sofisticada · S-L',desire:'El cuello que da un toque sofisticado sin necesitar accesorios.',p:'$47.900',pn:47900,cat:'aesthetic',badge:'',bc:'',colores:['#EDD5D5','#2A2A2A','#E8DDF5'],tend:false},
+  {n:'Blusa Romantique',d:'Romántica · S-L',desire:'Para quienes saben que la feminidad es un superpoder.',p:'$50.900',pn:50900,cat:'romantica',badge:'Popular',bc:'popular',colores:['#EDD5D5','#F5DDE0','#FAF0DC'],tend:true},
+  {n:'Blusa Luna y Estrellas',d:'Aesthetic · S-L',desire:'Tu energía cósmica hecha blusa. Diseño exclusivo Eclipse.',p:'$53.900',pn:53900,cat:'aesthetic',badge:'Exclusiva',bc:'',colores:['#2A2A2A','#E8DDF5','#DDD5ED'],tend:false},
+  {n:'Blusa Transparencia Chic',d:'Delicada · S-L',desire:'Delicada por fuera, poderosa por dentro.',p:'$55.900',pn:55900,po:'$68.000',ah:'18%',cat:'romantica',badge:'',bc:'',colores:['#fff','#EDD5D5','#E8DDF5'],tend:false},
+  {n:'Blusa Lino Natural',d:'Cómoda · S-XL',desire:'La textura que te hace sentir relajada y elegante al mismo tiempo.',p:'$40.900',pn:40900,cat:'casual',badge:'Nuevo',bc:'nuevo',colores:['#F5EDE0','#fff','#E8EAF0'],tend:false},
+  {n:'Blusa Degradé Rosa',d:'Trending · S-L',desire:'El degradé que domina las redes. Ahora disponible para ti.',p:'$51.900',pn:51900,cat:'aesthetic',badge:'🔥 Tendencia',bc:'popular',colores:['#F5DDE0','#EDD5D5','#E8DDF5'],tend:true},
+  {n:'Blusa Manga Globo',d:'Muy femenina · S-L',desire:'La manga que convierte cualquier look en un outfit de revista.',p:'$49.900',pn:49900,cat:'romantica',badge:'',bc:'',colores:['#EDD5D5','#E8DDF5','#fff'],tend:false},
+  {n:'Blusa Esencial Negra',d:'Básica premium · S-XL',desire:'La negra que todas necesitan y ninguna tiene igual.',p:'$37.900',pn:37900,cat:'casual',badge:'',bc:'',colores:['#2A2A2A','#3D3D3D','#EDD5D5'],tend:false},
+  {n:'Blusa Estrellas Lila',d:'Aesthetic · S-L',desire:'Para las noches de salida o para brillar en el día.',p:'$52.900',pn:52900,cat:'aesthetic',badge:'Popular',bc:'popular',colores:['#DDD5ED','#E8DDF5','#EDD5D5'],tend:false},
+  {n:'Blusa Flores Bordadas',d:'Artesanal · S-L',desire:'Bordado hecho con cuidado. Se nota la diferencia.',p:'$58.900',pn:58900,po:'$72.000',ah:'18%',cat:'romantica',badge:'Exclusiva',bc:'',colores:['#EDD5D5','#E8F5E8','#FAF0DC'],tend:false},
+  {n:'Blusa Satinada',d:'Elegante · S-L',desire:'La seda que no es seda pero se siente igual. Para noches especiales.',p:'$57.900',pn:57900,cat:'aesthetic',badge:'',bc:'',colores:['#EDD5D5','#DDD5ED','#FAF0DC'],tend:false},
+  {n:'Blusa Casual Verde',d:'Fresca · S-XL',desire:'El verde que combina con todo y alegra cualquier look.',p:'$38.900',pn:38900,cat:'casual',badge:'Nuevo',bc:'nuevo',colores:['#D5EDD8','#E8F5E8','#F5EDE0'],tend:false},
+  {n:'Blusa Cuadros Chic',d:'Moderna · S-XL',desire:'El cuadro que volvió a la moda y ahora lo llevas tú.',p:'$44.900',pn:44900,cat:'casual',badge:'Nuevo',bc:'nuevo',colores:['#fff','#2A2A2A','#E8DDF5'],tend:false}
+];
+
+function img(id, size){ return `${BASE}${id}=${size}`; }
+
+// ── TENDENCIA SCROLL ──
+function renderTend(){
+  const el = document.getElementById('tendScroll');
+  const tends = PRODS.map((p,i)=>({...p,i})).filter(p=>p.tend);
+  el.innerHTML = tends.map(p=>`
+    <div class="h-card" onclick="abrirModal(${p.i})">
+      <div class="h-card-img">
+        <img src="${img(IDs[p.i],'w360-no')}" alt="${p.n}" loading="lazy">
+        <div class="h-fire">🔥 Tendencia</div>
+      </div>
+      <div class="h-card-body">
+        <div class="h-name">${p.n}</div>
+        <div class="h-price">${p.p}</div>
+      </div>
+    </div>`).join('');
+}
+
+// ── GRILLAS ──
+function renderGrids(){
+  const cats = {romantica:'gridRomantica',casual:'gridCasual',aesthetic:'gridAesthetic'};
+  const nuevos = PRODS.map((p,i)=>({...p,i})).filter(p=>p.bc==='nuevo');
+  Object.entries(cats).forEach(([cat,id])=>{
+    const items = PRODS.map((p,i)=>({...p,i})).filter(p=>p.cat===cat);
+    document.getElementById(id).innerHTML = items.map(p=>cardHTML(p)).join('');
+  });
+  document.getElementById('gridNuevo').innerHTML = nuevos.map(p=>cardHTML(p)).join('');
+  document.querySelectorAll('.reveal,.prod-card').forEach(el=>obs.observe(el));
+}
+
+function cardHTML(p){
+  return `
+  <div class="prod-card reveal" data-cat="${p.cat}" data-bc="${p.bc}" onclick="abrirModal(${p.i})">
+    <div class="prod-img">
+      <img src="${img(IDs[p.i],'w380-h507-no')}" alt="${p.n}" loading="lazy">
+      ${p.badge?`<div class="p-badge ${p.bc}">${p.badge}</div>`:''}
+      <button class="p-fav" onclick="event.stopPropagation();toggleFav(this)" aria-label="Fav">♡</button>
+    </div>
+    <div class="prod-body">
+      <div class="p-cat">${p.cat==='romantica'?'🌸 Romántica':p.cat==='aesthetic'?'🌙 Aesthetic':'✨ Casual'}</div>
+      <div class="p-name">${p.n}</div>
+      <div class="p-desire">${p.desire}</div>
+      <div class="p-bottom">
+        <div><div class="p-price">${p.po?`<s>${p.po}</s> `:''}${p.p}</div><div class="p-tallas">S · M · L · XL</div></div>
+      </div>
+    </div>
+  </div>`;
+}
+
+function filtrar(cat,btn){
+  document.querySelectorAll('.cat-pill').forEach(b=>b.classList.remove('on'));
+  btn.classList.add('on');
+  document.querySelectorAll('.prod-card').forEach(c=>{
+    const match = cat==='todas' || c.dataset.cat===cat || (cat==='nuevo' && c.dataset.bc==='nuevo');
+    c.classList.toggle('hidden',!match);
+  });
+  document.querySelectorAll('.cat-divider').forEach(d=>{
+    if(cat!=='todas') d.style.display='none'; else d.style.display='';
+  });
+}
+
+// ── MODAL ──
+let prodActual=null, qty=1, pagoSel='';
+function abrirModal(i){
+  prodActual={...PRODS[i],i};
+  qty=1; pagoSel='';
+  document.getElementById('mImg').src = img(IDs[i],'w800-no');
+  document.getElementById('mNombre').textContent = prodActual.n;
+  document.getElementById('mDesire').textContent = prodActual.desire;
+  document.getElementById('mPrecio').textContent = prodActual.p;
+  const o=document.getElementById('mOld'), s=document.getElementById('mSave');
+  if(prodActual.po){o.textContent=prodActual.po;o.style.display='';s.textContent='−'+prodActual.ah;s.style.display='';}
+  else{o.style.display='none';s.style.display='none';}
+  const b=document.getElementById('mBadge');
+  if(prodActual.badge){b.textContent=prodActual.badge;b.style.display='';}else b.style.display='none';
+  document.getElementById('qtyNum').textContent=1;
+  document.querySelectorAll('.talla-btn').forEach((t,j)=>t.classList.toggle('on',j===1));
+  document.querySelectorAll('.pago-met').forEach(m=>m.classList.remove('on'));
+  document.getElementById('pagoInfo').classList.remove('show');
+  const colRow=document.getElementById('mColores');
+  colRow.innerHTML=(prodActual.colores||['#EDD5D5','#fff']).map((c,i)=>`<div class="color-dot${i===0?' on':''}" style="background:${c};${c==='#fff'?'border:.5px solid #ccc;':''}" onclick="selCol(this)"></div>`).join('');
+  document.getElementById('modalOv').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function cerrarDirecto(){document.getElementById('modalOv').classList.remove('open');document.body.style.overflow='';}
+function cerrarModal(e){if(e.target===document.getElementById('modalOv'))cerrarDirecto();}
+function selT(el){document.querySelectorAll('.talla-btn').forEach(t=>t.classList.remove('on'));el.classList.add('on');}
+function selCol(el){document.querySelectorAll('.color-dot').forEach(c=>c.classList.remove('on'));el.classList.add('on');}
+function chgQty(d){qty=Math.max(1,Math.min(10,qty+d));document.getElementById('qtyNum').textContent=qty;}
+function selPago(el,m){document.querySelectorAll('.pago-met').forEach(b=>b.classList.remove('on'));el.classList.add('on');pagoSel=m;document.getElementById('pagoInfo').classList.add('show');}
+function toggleFav(btn){btn.classList.toggle('on');btn.textContent=btn.classList.contains('on')?'♥':'♡';}
+function getTalla(){return document.querySelector('.talla-btn.on')?.textContent||'M';}
+function comprar(){
+  if(!prodActual)return;
+  const t=getTalla(),p=pagoSel||'A confirmar';
+  const total=(prodActual.pn*qty).toLocaleString('es-CO');
+  const msg=`Hola Eclipse Store! 🌙\n\n✅ Quiero comprar:\n👗 ${prodActual.n}\n📐 Talla: ${t}\n🔢 Cantidad: ${qty}\n💰 Total: $${total}\n💳 Pago: ${p}\n\n¡Espero el link! ✨`;
+  window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`,'_blank');
+}
+function consultarWa(){
+  if(!prodActual)return;
+  const msg=`Hola! Tengo una consulta sobre: ${prodActual.n} en Eclipse Store 🌙`;
+  window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`,'_blank');
+}
+// Highlights abrirModal global para portada
+function abrirModal(i){ return abrirModal(i); }
+
+// ── SCROLL REVEAL ──
+const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('vis');});},{threshold:0.06});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')cerrarDirecto();});
+
+renderTend();
+renderGrids();
+</script>
+</body>
+</html>
